@@ -2,3 +2,4 @@ materi pertemuan pertama sim:
 -kontrak kuliah
 -pendahuluan
 -review materi basis data
+-review materi statistika dasar
