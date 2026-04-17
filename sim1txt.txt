@@ -3,3 +3,7 @@ materi pertemuan pertama sim:
 -pendahuluan
 -review materi basis data
 -review materi statistika dasar
+
+materi pertemuan kedua sim:
+-koneksi data dari sql ke r
+-visualisasi data
